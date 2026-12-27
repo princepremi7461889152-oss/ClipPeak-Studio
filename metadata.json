@@ -1,0 +1,6 @@
+{
+  "name": "ClipPeak Studio",
+  "description": "AI-powered video peak clipper (16:9 to 9:16), 100+ language video dubbing studio, and 100+ animated caption styles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
